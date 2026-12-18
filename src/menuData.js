@@ -50,7 +50,7 @@ export const frios = [
 ]
 
 export const frozen = [
-  { nombre: 'Extasis cítrico', precio: '$3.50', descripcion: 'Un refrescante frozen de maracuyá de textura granizada y tono amarillo suave, preparado con pulpa y semillitas naturales de la fruta que le dan un toque ácido y tropical en cada sorbo.' },
+  { nombre: 'Extasis cítrico', precio: '$3.75', descripcion: 'Un refrescante frozen de maracuyá de textura granizada y tono amarillo suave, preparado con pulpa y semillitas naturales de la fruta que le dan un toque ácido y tropical en cada sorbo.' },
   { nombre: 'Frozen de café', precio: '$3.50', descripcion: 'Preparado con una mezcla fría y cremosa de café y hielo triturado, servido en un vaso veteado con tu elección de chocolate, caramelo o leche condensada para darle ese toque dulce perfecto en cada sorbo.' },
   { nombre: 'Fresa cacao', precio: '$4.00', descripcion: 'Frozen de fresa, leche y hielo triturado hasta lograr una textura cremosa y espesa, coronado y veteado directamente en el vaso con jarabe de chocolate para integrar ambos sabores en cada sorbo.' },
 ]
