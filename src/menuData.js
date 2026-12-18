@@ -72,6 +72,7 @@ export const contacto = {
   facebook: 'Borsari',
   instagramUrl: 'https://www.instagram.com/borsari._pasteleria?fqnt=eHZwcmZpNHZ5ZzRz',
   tiktokUrl: 'https://www.tiktok.com/@borsari._elsalvador.sv?_r=1&_t=ZS-9CK5jK0nA96',
+  facebookUrl: 'facebook.com/share/1SJowYSfQv/?mibextid=qi2Omg',
   tiktok: 'Borsari._elsalvador.sv',
   telefono: '7037 5370',
   telefonoLink: '+50370375370',

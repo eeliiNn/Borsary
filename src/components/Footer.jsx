@@ -42,6 +42,9 @@ export default function Footer() {
         <a href={contacto.tiktokUrl} target="_blank" rel="noopener noreferrer" aria-label="TikTok de Borsari">
           <TikTokIcon />
         </a>
+        <a href={contacto.facebookUrl} target="_blank" rel="noopener noreferrer" aria-label="Facebook de Borsari">
+          <FacebookIcon />
+        </a>
       </Reveal>
 
       <Reveal className="contacto">
